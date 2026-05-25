@@ -1,0 +1,26 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data (sensitive)
+data/*
+!data/.gitkeep
+
+# Models & Embeddings (large files)
+models/*
+!models/.gitkeep
+embeddings/*
+!embeddings/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
