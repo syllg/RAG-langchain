@@ -100,6 +100,7 @@ Thumbs.db
 # Uploaded user files (keep folder with .gitkeep)
 data/uploads/*
 !data/uploads/.gitkeep
+docs/*
 
 # Skills & agent configs (environment-specific)
 .agents/
